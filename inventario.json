@@ -1,0 +1,210 @@
+{
+  "version": 1,
+  "files": [
+    {
+      "name": "FORMAT.md",
+      "size": 5565,
+      "sha256": "b379bb1295b879a18faefdbca8aa4b56a8aa6f62db7fd8f2986b0dd48bf13f07"
+    },
+    {
+      "name": "INICIAR.cmd",
+      "size": 1150,
+      "sha256": "5b2b473b114f19d530a1b082372d4def8397cf6e4140907584ec3ec3f08c936f"
+    },
+    {
+      "name": "LEEME.md",
+      "size": 317,
+      "sha256": "63cc12ba104ac2b945a9096aa385d00d868d79db48cede8b0766cd3ab43a221c"
+    },
+    {
+      "name": "LICENSE",
+      "size": 1065,
+      "sha256": "94f12801cdc556caf05c03a7d647d9949516ca8a54f44b0953fccabf832d33f7"
+    },
+    {
+      "name": "PRIMERO.md",
+      "size": 6718,
+      "sha256": "d8b95ce38280da8c8f269a06770ba8103f907ca49a5a88f6b4c45b1da957d65e"
+    },
+    {
+      "name": "README.md",
+      "size": 7386,
+      "sha256": "95f96303df5858322f0e0322feef80d6006075e634fd306cd8f3d7608c40e55e"
+    },
+    {
+      "name": "criteria.mjs",
+      "size": 7218,
+      "sha256": "48a75bb6045c66c15acf485955fd9bb175fd37b26537182cc713fb3693602f43"
+    },
+    {
+      "name": "example.json",
+      "size": 4348,
+      "sha256": "2c576cf58201716a932cfe9fb04502364eced72389f22b81af1fb682bc0c7b18"
+    },
+    {
+      "name": "fonts/LEEME.md",
+      "size": 225,
+      "sha256": "068442c1f7b7d9b37d40a4ef715510b8b70e337878cd2bae784b13364902a56e"
+    },
+    {
+      "name": "fonts/bricolage-grotesque.txt",
+      "size": 4403,
+      "sha256": "4b5a7d8f37f5602621c8a8d7358a6a2e71317e6c231c661e15aef0275d3e07ba"
+    },
+    {
+      "name": "fonts/bricolage-grotesque.woff2",
+      "size": 145688,
+      "sha256": "696827c0458b3f0b58ea5e84566cb51ca1871c6012635f70f30673618479edc0"
+    },
+    {
+      "name": "fonts/hanken-grotesk.txt",
+      "size": 4402,
+      "sha256": "e02ccb89a86839b22feff7872ff5cc355cc0f58318d29eee20e2cf83a612f16d"
+    },
+    {
+      "name": "fonts/hanken-grotesk.woff2",
+      "size": 33796,
+      "sha256": "e13f6c7aff2454d72aad3d68997101c998d8320016a6bc9a9d23cb03522c5a81"
+    },
+    {
+      "name": "fonts/ibm-plex-mono.txt",
+      "size": 4363,
+      "sha256": "37784b44044a4ffd9256702b7c0982c37e5c8887ba90c6dca0479aea93dc898d"
+    },
+    {
+      "name": "fonts/ibm-plex-mono.woff2",
+      "size": 14184,
+      "sha256": "3af1455fe84a5ebc0b68d2e64984660cd00cc2aef1b5f8274631b3f5f2617341"
+    },
+    {
+      "name": "ledger.json",
+      "size": 244928,
+      "sha256": "fab81af88d0cae136edddb3d371c4dda78ad1fb53ae3863bc30646e005e12443"
+    },
+    {
+      "name": "qa.test.mjs",
+      "size": 7701,
+      "sha256": "2ebb2cf795aa61acbbfbc1922cdfcc8056fd355a6f91e5260855feb9428fd9c6"
+    },
+    {
+      "name": "rebuild.mjs",
+      "size": 2158,
+      "sha256": "9f227546d064aaea2dd5c438df862d8048e2f166207d2e88a81835efbbcd9806"
+    },
+    {
+      "name": "replay.mjs",
+      "size": 6795,
+      "sha256": "96669c7bcc78b75b73e1ae646e28872a54459f48626388362cf2c2ceb6f26ca7"
+    },
+    {
+      "name": "requests.json",
+      "size": 9402,
+      "sha256": "a6762ea3e4e14a27831f766514292f8f743d3f4fc91a4dbecb6375c6bd15f36c"
+    },
+    {
+      "name": "runner.mjs",
+      "size": 2833,
+      "sha256": "2a907428564e07d9762fc57195501f43d24c470f5899c330e85e3339dcabb79a"
+    },
+    {
+      "name": "same-request.html",
+      "size": 583831,
+      "sha256": "7498a80592391e70b568d3ed7ccc5c23b96e5209b07627378c08fd90c0737c13"
+    },
+    {
+      "name": "same.mjs",
+      "size": 2924,
+      "sha256": "6edaa2c7141a03a81610a25b782a51523a9b8c6c7f8f8fc601c727db8db2572d"
+    },
+    {
+      "name": "studio.css",
+      "size": 19871,
+      "sha256": "9410b0bed31ea6153dec05a62596cf4ea2753c12c946d907f2db7b3f619ebb97"
+    },
+    {
+      "name": "studio.mjs",
+      "size": 5897,
+      "sha256": "e27c9ada56cecfa76d7db56d719b33b288ed9853be2ae36ccd087ea33f2f225f"
+    },
+    {
+      "name": "versions/LEEME.md",
+      "size": 245,
+      "sha256": "d61b5c4f0cdcfd14dc4d8e11173b58ba681f13566961b947d1b47f222c1f4533"
+    },
+    {
+      "name": "versions/parcel-LICENSE",
+      "size": 1065,
+      "sha256": "94f12801cdc556caf05c03a7d647d9949516ca8a54f44b0953fccabf832d33f7"
+    },
+    {
+      "name": "versions/parcel-credits.md",
+      "size": 1231,
+      "sha256": "8590e0b76feb31ed01fac19b217c4ef2ed81f840ef36e09e34cabda178913bde"
+    },
+    {
+      "name": "versions/parcel-current.json",
+      "size": 2659842,
+      "sha256": "ee483f463a51f74dd4a56780e4b8429010549fc709fa04248487dd5d522d3ea1"
+    },
+    {
+      "name": "versions/parcel-next.json",
+      "size": 2672156,
+      "sha256": "01090ace7a2c025a381f4c7e7de2c9294f1fc7cdf80f10bcf16b618f103d32c3"
+    },
+    {
+      "name": "versions/parcel-runtime-LICENSE.txt",
+      "size": 10349,
+      "sha256": "6d1d968fb225eca367cb7f0b8831ab012a35d92b547e945e17ef8e7b05c3e5cc"
+    },
+    {
+      "name": "versions/parcel-runtime-README.md",
+      "size": 18326,
+      "sha256": "af05f224368dddbe38dca86f79cc58579fe9aeeff04723ba513c7ccac0e51d09"
+    },
+    {
+      "name": "versions/press-LICENSE",
+      "size": 1222,
+      "sha256": "037ad4ac15d549d651229095425a38d08efce3e642af43e96e041bcdf81bf457"
+    },
+    {
+      "name": "versions/press-credits.md",
+      "size": 1288,
+      "sha256": "703d4e5c1b4713bcc49f512f53dc3cfd11e6a8ccd6d12b27b0d4ca13315b7ad7"
+    },
+    {
+      "name": "versions/press-current.json",
+      "size": 2517640,
+      "sha256": "56710bb2f7f6616396252e50450de145c85f89f031444baeaf6a9ade9a36b722"
+    },
+    {
+      "name": "versions/press-next.json",
+      "size": 2520452,
+      "sha256": "89249867a77cc484a7af809d66e6f9ab3d87143a3027455042ce6c7416aa38f9"
+    },
+    {
+      "name": "versions/press-runtime-LICENSE.txt",
+      "size": 10173,
+      "sha256": "a6cba85bc92e0cff7a450b1d873c0eaa2e9fc96bf472df0247a26bec77bf3ff9"
+    },
+    {
+      "name": "versions/press-runtime-README.md",
+      "size": 18079,
+      "sha256": "a8fa2c13e4ff96fa0d4b74ac975c5041a4460f6e73d05ec9901a8f7dbadff734"
+    },
+    {
+      "name": "versions/runner-MIT.txt",
+      "size": 1353,
+      "sha256": "443c01b1d1014257525e0d13869e8ad4766fa06a8c1a218d0444b6e45d9d8d50"
+    },
+    {
+      "name": "viewer.html",
+      "size": 3443,
+      "sha256": "090e2ba4ef5407d6e67e3b7640e80f09c8c06860d88b8c0f7c745b3755a3bb37"
+    },
+    {
+      "name": "viewer.js",
+      "size": 35628,
+      "sha256": "b886de055774fa35f87d67d54f641f3ebc87eab6b0d1a3bb956c25cd2c0616d4"
+    }
+  ]
+}

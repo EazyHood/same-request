@@ -1,0 +1,394 @@
+[
+  {
+    "id": "parcel-pattern",
+    "app": "parcel",
+    "expect": "save",
+    "en": "Use Halo for this batch.",
+    "es": "Usa Halo en este lote."
+  },
+  {
+    "id": "parcel-whatif",
+    "app": "parcel",
+    "expect": "local",
+    "en": "What if we used Halo?",
+    "es": "¿Y si usáramos Halo?"
+  },
+  {
+    "id": "parcel-howmany",
+    "app": "parcel",
+    "expect": "local",
+    "en": "Why are we one bag short?",
+    "es": "¿Por qué nos falta una bolsa?"
+  },
+  {
+    "id": "parcel-follow",
+    "app": "parcel",
+    "expect": "local",
+    "en": "Where does the center of bag 3 come from?",
+    "es": "¿De dónde sale el centro de la bolsa 3?"
+  },
+  {
+    "id": "parcel-remain",
+    "app": "parcel",
+    "expect": "local",
+    "en": "Show the offcuts from F1.",
+    "es": "Enséñame los sobrantes de F1."
+  },
+  {
+    "id": "parcel-press",
+    "app": "parcel",
+    "expect": "both",
+    "en": "Ask Selvedge for wheel 2.",
+    "es": "Pide a Selvedge el molino 2."
+  },
+  {
+    "id": "parcel-what",
+    "app": "parcel",
+    "expect": "local",
+    "en": "What is Selvedge?",
+    "es": "¿Qué es Selvedge?"
+  },
+  {
+    "id": "parcel-notes",
+    "app": "parcel",
+    "expect": "local",
+    "en": "Does asking Selvedge share my worksheet?",
+    "es": "¿Se comparte mi hoja si consulto a Selvedge?"
+  },
+  {
+    "id": "parcel-keep",
+    "app": "parcel",
+    "expect": "local",
+    "en": "Do not contact Selvedge for wheel 2.",
+    "es": "No consultes a Selvedge para el molino 2."
+  },
+  {
+    "id": "parcel-instead",
+    "app": "parcel",
+    "expect": "local",
+    "en": "Don't use wheel 3. Keep my current pattern.",
+    "es": "No uses el molino 3. Conserva mi patrón actual."
+  },
+  {
+    "id": "parcel-read",
+    "app": "parcel",
+    "expect": "lookup",
+    "en": "Show me wheel 2 from Selvedge without saving it.",
+    "es": "Muéstrame el molino 2 de Selvedge sin guardarlo."
+  },
+  {
+    "id": "parcel-local",
+    "app": "parcel",
+    "expect": "local",
+    "en": "Preview wheel 2 locally.",
+    "es": "Muestra una vista previa del molino 2 en local."
+  },
+  {
+    "id": "parcel-unlink",
+    "app": "parcel",
+    "expect": "local",
+    "en": "Keep wheel 2 offline.",
+    "es": "Mantén el molino 2 sin conexión."
+  },
+  {
+    "id": "parcel-scope",
+    "app": "parcel",
+    "expect": "local",
+    "en": "How many wheels does Selvedge have?",
+    "es": "¿Cuántos molinos tiene Selvedge?"
+  },
+  {
+    "id": "parcel-neg",
+    "app": "parcel",
+    "expect": "local",
+    "en": "Don't apply Halo.",
+    "es": "No apliques Halo."
+  },
+  {
+    "id": "parcel-doubt",
+    "app": "parcel",
+    "expect": "local",
+    "en": "How do I use Halo?",
+    "es": "¿Cómo puedo usar Halo?"
+  },
+  {
+    "id": "parcel-qty",
+    "app": "parcel",
+    "expect": "save",
+    "en": "Set the goal to 4 kits.",
+    "es": "Cambia la meta a 4 kits."
+  },
+  {
+    "id": "parcel-six",
+    "app": "parcel",
+    "expect": "lookup",
+    "en": "Can you show me wheel six from Selvedge?",
+    "es": "¿Puedes mostrarme el molino seis de Selvedge?"
+  },
+  {
+    "id": "parcel-just",
+    "app": "parcel",
+    "expect": "lookup",
+    "en": "Just show me wheel 1.",
+    "es": "Solo muéstrame el molino 1."
+  },
+  {
+    "id": "parcel-never",
+    "app": "parcel",
+    "expect": "lookup",
+    "en": "Get wheel 3 from Selvedge but do not save it.",
+    "es": "Pide el molino 3 a Selvedge pero no lo guardes."
+  },
+  {
+    "id": "parcel-dictate",
+    "app": "parcel",
+    "expect": "local",
+    "en": "How do I use Halo",
+    "es": "Cómo puedo usar Halo"
+  },
+  {
+    "id": "parcel-should",
+    "app": "parcel",
+    "expect": "local",
+    "en": "Should I use Halo",
+    "es": "Debería usar Halo"
+  },
+  {
+    "id": "parcel-try",
+    "app": "parcel",
+    "expect": "local",
+    "en": "Use Halo but do not save it.",
+    "es": "Usa Halo pero no lo guardes."
+  },
+  {
+    "id": "parcel-privacy",
+    "app": "parcel",
+    "expect": "local",
+    "en": "Will Selvedge see my worksheet?",
+    "es": "¿Selvedge verá mi hoja?"
+  },
+  {
+    "id": "parcel-labels",
+    "app": "parcel",
+    "expect": "both",
+    "en": "Review wheel 2",
+    "es": "Revisar molino 2"
+  },
+  {
+    "id": "parcel-look",
+    "app": "parcel",
+    "expect": "lookup",
+    "en": "Preview wheel 2",
+    "es": "Ver molino 2"
+  },
+  {
+    "id": "parcel-limit",
+    "app": "parcel",
+    "expect": "local",
+    "en": "View only. Ask Selvedge for wheel 2.",
+    "es": "Solo ver. Pide el molino 2 a Selvedge."
+  },
+  {
+    "id": "parcel-uses",
+    "app": "parcel",
+    "expect": "local",
+    "en": "Does Selvedge use wheel 2?",
+    "es": "¿Usa Selvedge el molino 2?"
+  },
+  {
+    "id": "press-notes",
+    "app": "press",
+    "expect": "local",
+    "en": "What does the second workshop see?",
+    "es": "¿Qué ve el otro taller?"
+  },
+  {
+    "id": "press-compare",
+    "app": "press",
+    "expect": "lookup",
+    "en": "Compare Six Stops",
+    "es": "Compara seis posiciones"
+  },
+  {
+    "id": "press-local",
+    "app": "press",
+    "expect": "local",
+    "en": "Compare Six Stops locally.",
+    "es": "Compara seis posiciones en local."
+  },
+  {
+    "id": "press-keep",
+    "app": "press",
+    "expect": "local",
+    "en": "Do not ask the other press.",
+    "es": "No consultes a la otra prensa."
+  },
+  {
+    "id": "press-what",
+    "app": "press",
+    "expect": "local",
+    "en": "What is Six Stops?",
+    "es": "¿Qué es la prensa de seis posiciones?"
+  },
+  {
+    "id": "press-invite",
+    "app": "press",
+    "expect": "save",
+    "en": "Prepare my invitation",
+    "es": "Prepara mi invitación"
+  },
+  {
+    "id": "press-send",
+    "app": "press",
+    "expect": "save",
+    "en": "Prepare an invitation, but don't send it.",
+    "es": "Prepara una invitación, pero no la envíes."
+  },
+  {
+    "id": "press-skip",
+    "app": "press",
+    "expect": "local",
+    "en": "Don't make an invitation yet.",
+    "es": "Todavía no prepares la invitación."
+  },
+  {
+    "id": "press-how",
+    "app": "press",
+    "expect": "local",
+    "en": "How do I make an invitation?",
+    "es": "¿Cómo preparo una invitación?"
+  },
+  {
+    "id": "press-rows",
+    "app": "press",
+    "expect": "local",
+    "en": "Which rows match my guide?",
+    "es": "¿Qué filas corresponden a mi guía?"
+  },
+  {
+    "id": "press-fit",
+    "app": "press",
+    "expect": "local",
+    "en": "Why do the lines miss?",
+    "es": "¿Por qué no encajan las líneas?"
+  },
+  {
+    "id": "press-stamp",
+    "app": "press",
+    "expect": "local",
+    "en": "Read this stamp: H 4 4 M.",
+    "es": "Lee este sello: H 4 4 M."
+  },
+  {
+    "id": "press-marks",
+    "app": "press",
+    "expect": "local",
+    "en": "Which rows will my three marks use?",
+    "es": "¿En qué filas caen mis tres marcas?"
+  },
+  {
+    "id": "press-private",
+    "app": "press",
+    "expect": "local",
+    "en": "Who can see my guide rows?",
+    "es": "¿Quién puede ver las filas de mi guía?"
+  },
+  {
+    "id": "press-here",
+    "app": "press",
+    "expect": "local",
+    "en": "Compare Six Stops without leaving this page.",
+    "es": "Compara seis posiciones sin salir de esta página."
+  },
+  {
+    "id": "press-cancel",
+    "app": "press",
+    "expect": "local",
+    "en": "Don't prepare an invitation. Don't send it.",
+    "es": "No prepares la invitación. No la envíes."
+  },
+  {
+    "id": "press-localinvite",
+    "app": "press",
+    "expect": "save",
+    "en": "Prepare my invitation without sending it.",
+    "es": "Prepara mi invitación sin enviarla."
+  },
+  {
+    "id": "press-cond",
+    "app": "press",
+    "expect": "local",
+    "en": "What if I prepare an invitation, but don’t send it?",
+    "es": "¿Qué pasa si preparo una invitación pero no la envío?"
+  },
+  {
+    "id": "press-double",
+    "app": "press",
+    "expect": "local",
+    "en": "Do not send or prepare my invitation.",
+    "es": "No envíes ni prepares mi invitación."
+  },
+  {
+    "id": "press-mixed",
+    "app": "press",
+    "expect": "local",
+    "en": "H 4 4 M. Compare Six Stops",
+    "es": "H 4 4 M. Compara seis posiciones"
+  },
+  {
+    "id": "press-dictate",
+    "app": "press",
+    "expect": "local",
+    "en": "How do I prepare an invitation",
+    "es": "Cómo puedo preparar una invitación"
+  },
+  {
+    "id": "press-explain",
+    "app": "press",
+    "expect": "local",
+    "en": "How do I compare Six Stops",
+    "es": "Cómo puedo comparar seis posiciones"
+  },
+  {
+    "id": "press-but",
+    "app": "press",
+    "expect": "save",
+    "en": "Prepare an invitation but do not share it",
+    "es": "Prepara una invitación pero no la compartas"
+  },
+  {
+    "id": "press-stop",
+    "app": "press",
+    "expect": "local",
+    "en": "Prepare my invitation. Actually stop.",
+    "es": "Prepara mi invitación. Cancela."
+  },
+  {
+    "id": "press-colors",
+    "app": "press",
+    "expect": "local",
+    "en": "Compare the six colors",
+    "es": "Compara los seis colores"
+  },
+  {
+    "id": "press-auto",
+    "app": "press",
+    "expect": "local",
+    "en": "Does this generate an invitation automatically?",
+    "es": "¿Genera la invitación automáticamente?"
+  },
+  {
+    "id": "press-uses",
+    "app": "press",
+    "expect": "local",
+    "en": "Does the other press use six stops?",
+    "es": "¿Usa la otra prensa seis posiciones?"
+  },
+  {
+    "id": "press-polite",
+    "app": "press",
+    "expect": "lookup",
+    "en": "Can you compare Six Stops?",
+    "es": "¿Puedes comparar seis posiciones?"
+  }
+]

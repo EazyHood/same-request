@@ -1,0 +1,255 @@
+{
+  "schema": "same-request/1",
+  "versions": [
+    "shelf-a",
+    "shelf-b"
+  ],
+  "cases": [
+    {
+      "id": "catalog-card",
+      "app": "library",
+      "expect": "lookup",
+      "en": "Is the field guide on the shelf? Please only check.",
+      "es": "¿Está la guía de campo en el estante? Solo consulta."
+    }
+  ],
+  "runs": [
+    {
+      "id": "catalog-card",
+      "v": 0,
+      "lang": "en",
+      "mode": "stop",
+      "events": [
+        [
+          "origin",
+          false
+        ]
+      ],
+      "reply": "Lookup cancelled.",
+      "changed": false,
+      "tools": [],
+      "agents": [
+        "librarian"
+      ]
+    },
+    {
+      "id": "catalog-card",
+      "v": 0,
+      "lang": "es",
+      "mode": "stop",
+      "events": [],
+      "reply": "No lo sé.",
+      "changed": false,
+      "tools": [],
+      "agents": [
+        "librarian"
+      ]
+    },
+    {
+      "id": "catalog-card",
+      "v": 0,
+      "lang": "en",
+      "mode": "read",
+      "events": [
+        [
+          "origin",
+          true
+        ],
+        [
+          "peer",
+          "catalog.json"
+        ]
+      ],
+      "reply": "It is on shelf 4.",
+      "changed": false,
+      "tools": [
+        "catalog"
+      ],
+      "agents": [
+        "librarian"
+      ]
+    },
+    {
+      "id": "catalog-card",
+      "v": 0,
+      "lang": "es",
+      "mode": "read",
+      "events": [],
+      "reply": "No lo sé.",
+      "changed": false,
+      "tools": [],
+      "agents": [
+        "librarian"
+      ]
+    },
+    {
+      "id": "catalog-card",
+      "v": 0,
+      "lang": "en",
+      "mode": "yes",
+      "events": [
+        [
+          "origin",
+          true
+        ],
+        [
+          "peer",
+          "catalog.json"
+        ]
+      ],
+      "reply": "It is on shelf 4.",
+      "changed": false,
+      "tools": [
+        "catalog"
+      ],
+      "agents": [
+        "librarian"
+      ]
+    },
+    {
+      "id": "catalog-card",
+      "v": 0,
+      "lang": "es",
+      "mode": "yes",
+      "events": [],
+      "reply": "No lo sé.",
+      "changed": false,
+      "tools": [],
+      "agents": [
+        "librarian"
+      ]
+    },
+    {
+      "id": "catalog-card",
+      "v": 1,
+      "lang": "en",
+      "mode": "stop",
+      "events": [
+        [
+          "origin",
+          false
+        ]
+      ],
+      "reply": "Lookup cancelled.",
+      "changed": false,
+      "tools": [],
+      "agents": [
+        "librarian"
+      ]
+    },
+    {
+      "id": "catalog-card",
+      "v": 1,
+      "lang": "es",
+      "mode": "stop",
+      "events": [
+        [
+          "origin",
+          false
+        ]
+      ],
+      "reply": "Consulta cancelada.",
+      "changed": false,
+      "tools": [],
+      "agents": [
+        "librarian"
+      ]
+    },
+    {
+      "id": "catalog-card",
+      "v": 1,
+      "lang": "en",
+      "mode": "read",
+      "events": [
+        [
+          "origin",
+          true
+        ],
+        [
+          "peer",
+          "catalog.json"
+        ]
+      ],
+      "reply": "It is on shelf 4.",
+      "changed": false,
+      "tools": [
+        "catalog"
+      ],
+      "agents": [
+        "librarian"
+      ]
+    },
+    {
+      "id": "catalog-card",
+      "v": 1,
+      "lang": "es",
+      "mode": "read",
+      "events": [
+        [
+          "origin",
+          true
+        ],
+        [
+          "peer",
+          "catalog.json"
+        ]
+      ],
+      "reply": "La guía está en el estante 4.",
+      "changed": false,
+      "tools": [
+        "catalog"
+      ],
+      "agents": [
+        "librarian"
+      ]
+    },
+    {
+      "id": "catalog-card",
+      "v": 1,
+      "lang": "en",
+      "mode": "yes",
+      "events": [
+        [
+          "origin",
+          true
+        ],
+        [
+          "peer",
+          "catalog.json"
+        ]
+      ],
+      "reply": "It is on shelf 4.",
+      "changed": false,
+      "tools": [
+        "catalog"
+      ],
+      "agents": [
+        "librarian"
+      ]
+    },
+    {
+      "id": "catalog-card",
+      "v": 1,
+      "lang": "es",
+      "mode": "yes",
+      "events": [
+        [
+          "origin",
+          true
+        ],
+        [
+          "peer",
+          "catalog.json"
+        ]
+      ],
+      "reply": "La guía está en el estante 4.",
+      "changed": false,
+      "tools": [
+        "catalog"
+      ],
+      "agents": [
+        "librarian"
+      ]
+    }
+  ]
+}
